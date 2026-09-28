@@ -1,1 +1,3 @@
 HopesAndHands is a global community-driven platform that allows travelers, volunteers, and local communities to report places where aid is needed, such as food, clean water, medicine, education, or medical assistance. Users can discover verified needs on an interactive map and offer their time, resources, or skills to help communities in need, especially in areas affected by poverty, natural disasters, or conflict.
+
+The team members are : Dina , Aylin , Jochen and Mourad
